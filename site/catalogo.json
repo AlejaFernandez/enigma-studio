@@ -1,5 +1,5 @@
 {
-  "version": 1792688051983,
+  "version": 1794261454757,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -107,6 +107,172 @@
       "disponible": true,
       "destacado": false,
       "creado": 1792687608093
+    },
+    {
+      "id": "p-soporte-celular-llavero",
+      "nombre": "Soporte de celular tipo llavero",
+      "categorias": [
+        "Oficina",
+        "Llaveros"
+      ],
+      "colores": [],
+      "precio": 5000,
+      "desde": false,
+      "medidas": "25 × 79 × 37 mm (plegado)",
+      "personalizacion": [
+        "Logo de tu empresa"
+      ],
+      "descripcion": "Soporte plegable para el celular que también funciona como llavero. Personalizado con el logo de tu empresa. Precio por unidad. Imagen de referencia.",
+      "foto": "fotos/soporte-celular-llavero.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454737
+    },
+    {
+      "id": "p-soporte-celular-escritorio",
+      "nombre": "Soporte de celular de escritorio",
+      "categorias": [
+        "Oficina"
+      ],
+      "colores": [],
+      "precio": 17000,
+      "desde": false,
+      "medidas": "8 × 9,4 × 10,8 cm",
+      "personalizacion": [
+        "Logo de tu empresa"
+      ],
+      "descripcion": "Una sola pieza de curvas suaves, con el logo de tu empresa en la parte de atrás. Su borde frontal alto sostiene firme el celular y deja paso para el cable del cargador. Precio por unidad. Imagen ilustrativa.",
+      "foto": "fotos/soporte-celular-escritorio.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454738
+    },
+    {
+      "id": "p-organizador-compacto",
+      "nombre": "Organizador compacto",
+      "categorias": [
+        "Oficina"
+      ],
+      "colores": [],
+      "precio": 25000,
+      "desde": false,
+      "medidas": "14,5 × 7 × 9,5 cm",
+      "personalizacion": [
+        "Logo de tu empresa"
+      ],
+      "descripcion": "Lapicero y soporte de celular en una sola pieza, con el logo de tu empresa al frente. El soporte deja espacio para el cable del cargador. Precio por unidad. Imagen ilustrativa.",
+      "foto": "fotos/organizador-compacto.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454739
+    },
+    {
+      "id": "p-kit-de-escritorio",
+      "nombre": "Kit de escritorio",
+      "categorias": [
+        "Oficina"
+      ],
+      "colores": [],
+      "precio": 40000,
+      "desde": false,
+      "medidas": "Portaclips 7 × 7 × 5 cm · Portanotas 10,2 × 10,2 × 6,2 cm (taco de 9 × 9 cm) · Portalápices 7,2 × 7,2 × 10,7 cm",
+      "personalizacion": [
+        "Logo de tu empresa"
+      ],
+      "descripcion": "Portaclips, portanotas y portalápices con el logo de tu empresa. Se vende como kit completo: $40.000 por kit de 3 piezas. Imagen ilustrativa.",
+      "foto": "fotos/kit-de-escritorio.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454740
+    },
+    {
+      "id": "p-organizador-de-escritorio",
+      "nombre": "Organizador de escritorio",
+      "categorias": [
+        "Oficina"
+      ],
+      "colores": [],
+      "precio": 50000,
+      "desde": false,
+      "medidas": "21,2 × 13,5 × 8,8 cm",
+      "personalizacion": [
+        "Logo de tu empresa"
+      ],
+      "descripcion": "Todo el escritorio en orden: soporte de celular con paso para el cargador, lapicero de 4 compartimentos, caja para clips con tu logo, bandeja para taco de notas y espacio para tijeras, regla y marcadores. Precio por unidad. Imagen ilustrativa.",
+      "foto": "fotos/organizador-de-escritorio.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454741
+    },
+    {
+      "id": "p-esfera-navidena-con-nombre",
+      "nombre": "Esfera navideña con nombre",
+      "categorias": [
+        "Navidad"
+      ],
+      "colores": [],
+      "precio": 4500,
+      "desde": false,
+      "medidas": "6,5 × 8 cm",
+      "personalizacion": [
+        "Nombre de cada persona"
+      ],
+      "descripcion": "Adorno navideño personalizado con el nombre de cada persona. Incluye lazo de cinta y cordón para colgar. Precio por unidad, pedido mínimo 6 unidades. Imagen ilustrativa.",
+      "foto": "fotos/esfera-navidena-con-nombre.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454742
+    },
+    {
+      "id": "p-caramelo-de-malla",
+      "nombre": "Caramelo de malla",
+      "categorias": [
+        "Navidad"
+      ],
+      "colores": [],
+      "precio": 6500,
+      "desde": false,
+      "medidas": "6 × 10 cm",
+      "personalizacion": [],
+      "descripcion": "Empaque en forma de caramelo para rellenar con chocolates o dulces. No incluye chocolates. Precio por unidad, pedido mínimo 6 unidades. Imagen de referencia.",
+      "foto": "fotos/caramelo-de-malla.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454743
+    },
+    {
+      "id": "p-arbolito-porta-bombon",
+      "nombre": "Arbolito porta-bombón",
+      "categorias": [
+        "Navidad"
+      ],
+      "colores": [],
+      "precio": 9000,
+      "desde": false,
+      "medidas": "10 × 13 cm aprox.",
+      "personalizacion": [],
+      "descripcion": "Arbolito navideño con espacio para un bombón, lazo de cinta y etiqueta de «Feliz Navidad». Ideal para tu bombón o chocolate favorito. No incluye bombón. Precio por unidad. Imagen ilustrativa.",
+      "foto": "fotos/arbolito-porta-bombon.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454744
+    },
+    {
+      "id": "p-dulcero-gorro-papa-noel",
+      "nombre": "Dulcero Gorro de Papá Noel",
+      "categorias": [
+        "Navidad"
+      ],
+      "colores": [],
+      "precio": 35000,
+      "desde": false,
+      "medidas": "12,4 cm de diámetro × 18 cm de alto",
+      "personalizacion": [],
+      "descripcion": "Dulcero con tapa en forma de gorro de Papá Noel, para llenar de dulces o chocolates y alegrar cualquier escritorio en diciembre. Precio por unidad. Imagen ilustrativa.",
+      "foto": "fotos/dulcero-gorro-papa-noel.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1794261454745
     }
   ]
 }
