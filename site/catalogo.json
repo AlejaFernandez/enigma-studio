@@ -1,5 +1,5 @@
 {
-  "version": 1795880703810,
+  "version": 1795884303257,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -366,6 +366,40 @@
       "disponible": true,
       "destacado": false,
       "creado": 1795880683845
+    },
+    {
+      "id": "p-soporte-multifuncion",
+      "nombre": "Soporte multifunción de pared",
+      "categorias": [
+        "Soporte"
+      ],
+      "colores": [
+        "c-blanco",
+        "c-azul",
+        "c-rosado",
+        "c-amarillo",
+        "c-morado",
+        "c-negro",
+        "c-rojo",
+        "c-naranja"
+      ],
+      "precio": 15000,
+      "desde": true,
+      "medidas": "",
+      "personalizacion": [
+        "1 control",
+        "Control + celular",
+        "3 controles",
+        "A la medida"
+      ],
+      "descripcion": "Soporte de pared para tener a mano el control del aire o del TV y el celular mientras carga. Viene en varios tamaños: para un control, para control y celular, o para tres controles. También lo hacemos a la medida de lo que necesites guardar; el precio depende del tamaño. Resiste hasta 60 °C: ideal para interiores.",
+      "foto": "fotos/soporte-multifuncion.jpg",
+      "fotos": [
+        "fotos/soporte-multifuncion-2.jpg"
+      ],
+      "disponible": true,
+      "destacado": false,
+      "creado": 1795884303257
     }
   ]
 }
