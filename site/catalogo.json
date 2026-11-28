@@ -1,5 +1,5 @@
 {
-  "version": 1794261476385,
+  "version": 1795879680430,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -273,6 +273,66 @@
       "disponible": true,
       "destacado": false,
       "creado": 1794261454745
+    },
+    {
+      "id": "p-llavero-cordon-con-nombre",
+      "nombre": "Llavero de cordón con nombre",
+      "categorias": [
+        "Llaveros"
+      ],
+      "colores": [
+        "c-blanco",
+        "c-azul",
+        "c-rosado",
+        "c-amarillo",
+        "c-morado",
+        "c-negro",
+        "c-rojo",
+        "c-naranja"
+      ],
+      "precio": 15000,
+      "desde": true,
+      "medidas": "",
+      "personalizacion": [
+        "Nombre",
+        "Color",
+        "Dije a elección"
+      ],
+      "descripcion": "Llavero de cordón con las letras de tu nombre y dijes como corazón, moño o flor, en el color que más te guste. Perfecto para el bolso, la mochila o las llaves, y como regalo. Resiste hasta 60 °C: evita dejarlo al sol directo o dentro del carro.",
+      "foto": "fotos/llavero-cordon-con-nombre.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1795879680420
+    },
+    {
+      "id": "p-llavero-nombre-y-dije",
+      "nombre": "Llavero con nombre y dije",
+      "categorias": [
+        "Llaveros"
+      ],
+      "colores": [
+        "c-blanco",
+        "c-azul",
+        "c-rosado",
+        "c-amarillo",
+        "c-morado",
+        "c-negro",
+        "c-rojo",
+        "c-naranja"
+      ],
+      "precio": 15000,
+      "desde": true,
+      "medidas": "",
+      "personalizacion": [
+        "Nombre",
+        "Color",
+        "Dije a elección"
+      ],
+      "descripcion": "Llavero con tu nombre en relieve, cordón y un dije a tu gusto. Tú eliges los colores. Ideal para las llaves, el bolso o la mochila, o como detalle para regalar. Resiste hasta 60 °C: evita dejarlo al sol directo o dentro del carro.",
+      "foto": "fotos/llavero-nombre-y-dije.jpg",
+      "disponible": true,
+      "destacado": false,
+      "creado": 1795879680421
     }
   ]
 }
