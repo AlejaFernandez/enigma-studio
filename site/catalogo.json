@@ -1,5 +1,5 @@
 {
-  "version": 1795879680430,
+  "version": 1795879966254,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -328,11 +328,14 @@
         "Color",
         "Dije a elección"
       ],
-      "descripcion": "Llavero con tu nombre en relieve, cordón y un dije a tu gusto. Tú eliges los colores. Ideal para las llaves, el bolso o la mochila, o como detalle para regalar. Resiste hasta 60 °C: evita dejarlo al sol directo o dentro del carro.",
+      "descripcion": "Llavero con tu nombre en relieve, cordón y un dije a tu gusto: lo hacemos con el personaje, logo o diseño que tú quieras. Tú eliges los colores. Ideal para las llaves, el bolso o la mochila, o como detalle para regalar. Resiste hasta 60 °C: evita dejarlo al sol directo o dentro del carro.",
       "foto": "fotos/llavero-nombre-y-dije.jpg",
       "disponible": true,
       "destacado": false,
-      "creado": 1795879680421
+      "creado": 1795879680421,
+      "fotos": [
+        "fotos/llavero-nombre-y-dije-2.jpg"
+      ]
     }
   ]
 }

@@ -177,6 +177,10 @@ dialog[open]{animation:dlg .22s ease-out}
 .detail textarea{width:100%;min-height:84px;border:1.5px solid var(--line);border-radius:12px;padding:.7rem .85rem;background:var(--bg);resize:vertical;margin-bottom:1rem}
 .detail .btn{width:100%}
 .hint{font-size:.84rem;color:var(--muted);margin:.6rem 0 0}
+.thumbs{display:flex;gap:.5rem;margin-top:.6rem}
+.thumbs button{width:64px;height:64px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:var(--indigo-soft)}
+.thumbs button[aria-pressed="true"]{border-color:var(--accent)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:640px){.detail{grid-template-columns:1fr}.detail .ph{aspect-ratio:4/3}}
 
 .form h2{font:700 1.5rem var(--display);margin:0 0 1.25rem;letter-spacing:-.015em}
@@ -556,8 +560,21 @@ function openDetail(p){
   var facts=h('dl',{class:'facts'});
   if(p.medidas)facts.append(h('dt',null,'Medidas'),h('dd',null,p.medidas));
   if(p.categorias&&p.categorias.length)facts.append(h('dt',null,p.categorias.length>1?'Categorías':'Categoría'),h('dd',null,p.categorias.join(', ')));
+  var fotos=[p.foto].concat(p.fotos||[]).filter(Boolean);
+  var mainImg=fotos.length?h('img',{src:fotos[0],alt:p.nombre}):null;
+  var galeria=h('div',null,h('div',{class:'ph'},mainImg||h('span',{html:ICON.hex})));
+  if(fotos.length>1){
+    var thumbs=h('div',{class:'thumbs'});
+    fotos.forEach(function(src,i){
+      var b=h('button',{type:'button','aria-label':'Foto '+(i+1),'aria-pressed':i?'false':'true',onclick:function(){
+        mainImg.src=src;Array.prototype.forEach.call(thumbs.children,function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      }},h('img',{src:src,alt:''}));
+      thumbs.append(b);
+    });
+    galeria.append(thumbs);
+  }
   var body=h('div',{class:'detail'},
-    h('div',{class:'ph'},p.foto?h('img',{src:p.foto,alt:p.nombre}):h('span',{html:ICON.hex})),
+    galeria,
     h('div',null,
       h('h2',{id:'dlg-t'},p.nombre),
       h('p',{class:'dlg-price'},priceNode(p,'')),
