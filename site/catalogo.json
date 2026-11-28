@@ -1,5 +1,5 @@
 {
-  "version": 1795879966254,
+  "version": 1795880683845,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -336,6 +336,27 @@
       "fotos": [
         "fotos/llavero-nombre-y-dije-2.jpg"
       ]
+    },
+    {
+      "id": "p-soporte-para-cascos",
+      "nombre": "Soporte para cascos de pared",
+      "categorias": [
+        "Soporte"
+      ],
+      "colores": [],
+      "precio": 17000,
+      "desde": false,
+      "medidas": "",
+      "personalizacion": [],
+      "descripcion": "Soporte de pared para colgar tu casco de moto y tenerlo siempre a mano, sin ocupar espacio en el piso. Se fija a la pared con tornillos. Precio por unidad. Resiste hasta 60 °C: ideal para interiores.",
+      "foto": "fotos/soporte-para-cascos.jpg",
+      "fotos": [
+        "fotos/soporte-para-cascos-2.jpg",
+        "fotos/soporte-para-cascos-3.jpg"
+      ],
+      "disponible": true,
+      "destacado": false,
+      "creado": 1795880683845
     }
   ]
 }
