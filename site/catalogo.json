@@ -1,5 +1,5 @@
 {
-  "version": 1795880697685,
+  "version": 1795880703810,
   "config": {
     "whatsapp": "3003060123",
     "instagram": "enigmastudio.co",
@@ -343,7 +343,16 @@
       "categorias": [
         "Soporte"
       ],
-      "colores": [],
+      "colores": [
+        "c-blanco",
+        "c-azul",
+        "c-rosado",
+        "c-amarillo",
+        "c-morado",
+        "c-negro",
+        "c-rojo",
+        "c-naranja"
+      ],
       "precio": 17000,
       "desde": false,
       "medidas": "",
